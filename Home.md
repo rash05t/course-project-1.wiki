@@ -1,0 +1,1 @@
+Welcome to the course-project-1 wiki!![image](https://user-images.githubusercontent.com/111347214/204343419-44de8d2b-b80f-4799-b786-d6856df90d2d.png)
